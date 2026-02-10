@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadeau pour toi !</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            text-align: center;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+        }
+        h1 { color: #667eea; }
+        .emoji { font-size: 80px; }
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">💩</div>
+        <h1>reg stp</h1>
+        <p>mecc vidéo de ouf regarde</p>
+        <button onclick="window.location.href='https://www.youtube.com/watch?v=dQw4w9WgXcQ'">
+            reg ici fdp
+        </button>
+    </div>
+    <script>
+        fetch('/log').then(r=>r.json()).catch(e=>console.log('ok'));
+    </script>
+</body>
+</html>
